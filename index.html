@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post Layout - Startup Style</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* التنسيقات العامة */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+            line-height: 1.8;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            padding: 40px 20px;
+        }
+
+        /* حاوية المقال (Container) */
+        .blog-post {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* منطقة الرأس (Title, Author, Date) */
+        .post-header {
+            margin-bottom: 40px;
+            text-align: right;
+        }
+
+        .post-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            color: #000;
+        }
+
+        .post-meta {
+            font-size: 0.95rem;
+            color: #666;
+            display: flex;
+            gap: 15px;
+        }
+
+        .author-name {
+            font-weight: 600;
+            color: #007bff; /* لون مميز للكاتب */
+        }
+
+        /* منطقة المحتوى (Main Content Area) */
+        .post-content {
+            font-size: 1.15rem;
+            color: #333;
+        }
+
+        .post-content p {
+            margin-bottom: 25px;
+        }
+
+        /* تنسيق بسيط للصور إذا وُجدت */
+        .post-content img {
+            width: 100%;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        /* فاصل بسيط */
+        .divider {
+            height: 1px;
+            background-color: #eee;
+            margin: 30px 0;
+        }
+
+        /* Responsive - للموبايل */
+        @media (max-width: 600px) {
+            .post-title {
+                font-size: 1.8rem;
+            }
+            body {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <article class="blog-post">
+        <header class="post-header">
+            <h1 class="post-title">كيف تبني علامة تجارية قوية لشركتك الناشئة في 2025</h1>
+            
+            <div class="post-meta">
+                <span class="author">بواسطة <span class="author-name">أحمد ممدوح</span></span>
+                <span class="date">23 ديسمبر 2025</span>
+            </div>
+        </header>
+
+        <div class="divider"></div>
+
+        <div class="post-content">
+            <p>تبدأ الرحلة دائماً بفكرة، ولكن ما يجعل الشركة الناشئة تنجح فعلياً هو الطريقة التي تعرض بها هذه الفكرة للعالم. التصميم البسيط والنظيف هو أول خطوة لبناء الثقة مع عملائك.</p>
+            
+            <p>في هذا المقال، سنستعرض أهمية "التنسيق" في إيصال رسالتك. عندما يكون المحتوى منظماً، يسهل على القارئ استيعاب القيمة التي تقدمها شركتك دون تشتت.</p>
+            
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80" alt="Startup Workspace">
+
+            <p>تذكر دائماً أن "الأقل هو الأكثر" (Less is More). استخدام المساحات البيضاء والخطوط الواضحة ليس مجرد جماليات، بل هو استراتيجية تسويقية ذكية لزيادة معدل البقاء في صفحتك.</p>
+        </div>
+    </article>
+
+</body>
+</html>
